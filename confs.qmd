@@ -2,6 +2,7 @@
 title: "Conferences"
 ---
 
+- *Spread-based Temporal Hierarchy Forecasting for Day-ahead Electricity Market*. **Energy Finance Christmas 26**, Paris, France (Dec 2026). Invited talk. <a href="https://drive.google.com/file/d/1XkCHIh1fYRBbpsyC9P1r3NOyjLVkco-G/view?usp=share_link" class="bi bi-file-earmark-arrow-down-fill" download aria-label="Download"></a>
 - *Statistical and economic evaluation of forecasts in electricity markets: beyond RMSE and MAE*. **IFORS**, Vienna, Austria (Jul 2026). Contributed talk.
 - *Isotonic Quantile Regression Averaging for uncertainty quantification of electricity price forecasts*. **46th International Symposium on Forecasting**, Montreal, Canada (Jun 2026). Contributed talk. <a href="https://drive.google.com/file/d/1z2jtgw-LoS7K9W-SNAOJ-TkxbGWRnwaM/view?usp=share_link" class="bi bi-file-earmark-arrow-down-fill" download aria-label="Download"></a>
 - *How stubborn anticonformists drive social hysteresis - quenched anticonformity in the multistate q-voter model on networks*. **NetSci 2026**, Boston, United States (Jun 2026). Poster. <a href="https://drive.google.com/file/d/1oPtFyX1FPiRJLFtI5E4C9dqIIptv1vSS/view?usp=share_link" class="bi bi-file-earmark-arrow-down-fill" download aria-label="Download"></a>
